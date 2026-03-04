@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+
+  <body>
+    <header class="nav">
+      <div class="container">
+        <a class="logo" href="./index.html">Business Name</a>
+        <nav class="links">
+          <a href="./services.html">Services</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>About Our Business</h1>
+        <p>Built on quality, trust, and long-term relationships.</p>
+      </section>
+
+      <section class="card">
+        <p>
+          We are a locally owned business committed to delivering consistent,
+          high-quality service. Our focus is simple: do great work, communicate
+          clearly, and treat customers right.
+        </p>
+
+        <p>
+          Whether you’re a first-time customer or a long-term client, our goal
+          is to make the process smooth and professional from start to finish.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© <span id="y"></span> Business Name</div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
